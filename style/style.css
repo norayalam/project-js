@@ -1,0 +1,524 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+html,
+body{
+   overflow-x: hidden;
+   max-width: 100%;
+}
+#top{
+background-color: rgba(0, 0, 0, 0.099);
+   width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    border: 2px solid black;
+}
+.logo img{
+    width: auto;
+    height: 100px;
+    width: 400px;
+    color: azure;
+margin-left: 20px;
+}
+#links-1 , #links-2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: black;
+    font-size: 20px;
+    
+}
+/* #links-2{
+    display: none;
+} */
+#links-1 a , #links-2 a {
+    color: black;
+    text-decoration: none;
+    margin-left: 10px;
+}
+#links-1 a  i, #links-2 a i {
+gap: 5px;
+padding: 20px;
+margin-left: 5px;
+}
+#cart-icon a {
+    color: black;
+    width: 20px;
+    margin-right: 13px;
+}
+#cart-icon a i{
+    font-size: 25px;
+}
+
+
+#your-form{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(236, 203, 243);
+    width: 400px;
+border-radius: 8px;
+display: flex;
+flex-direction: column;
+border: 2px solid black;
+padding: 25px;
+gap: 10px;
+margin: auto;
+}
+#your-form h2{
+    text-align: center;
+    font-size: 35px;
+}
+#your-form input{
+    padding: 6px;
+}
+ .links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+ }
+ .links a{
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+ }
+ #links-2 h2{
+    font-size: 20px;
+    margin-left: 9px;
+ }
+
+ .nav-2{
+padding: 12px 24px;
+    border: 1px solid black;
+ }
+ .catogry-list{
+    margin-top: 95px;
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+    align-items: center;
+    gap: 24px;
+ }
+ .cat-link{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+
+ }
+ .he-ro{
+display: flex;
+   justify-content: center;
+   padding: 20px;
+background-color: black;
+ }
+ .hero-container{
+    border: 2px solid black;
+   gap: 1px;
+    display: grid;
+    grid-template-columns: 270px minmax(180px , 260px) 270px;
+    width: fit-content;
+    background-color: rgba(15, 16, 16, 0.568);}
+    /* grid-template-rows: 210px 240px 210px;
+ } */
+ .hero-par {
+width: 100%;
+   height: 100%;
+overflow: hidden;
+
+ }
+ .hero-par img{
+   width: 100%;
+   height: 100%;
+    
+    object-fit: cover;
+     
+    display: block;
+ }
+ .hero-par-wide{
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+ }
+ .hero-par-wide img{
+        width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+ }
+ .hero-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    
+ }
+ .hero-text h2{
+    color: azure;
+    font-style: italic;
+    font-size: 50px;
+ }
+
+/* #offers{
+    background-color: rgba(58, 65, 75, 0.247);
+} */
+ #offers h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+ }
+
+ .offer-container{
+    background-color: rgba(58, 65, 75, 0.247);
+    gap: 40px;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .offer-container .card{
+    margin-top: -50px;
+    border: 2px solid black;
+    margin-top: 250px;
+    background-color: rgba(236, 203, 227, 0.681);
+    border-radius: 8px;
+ }
+ 
+ .offer-container .card-1{
+     background-color:  rgba(3, 3, 51, 0.627); 
+    border: 2px solid black;
+    margin-top: 250px;
+    border-radius: 8px;
+ }
+ .offer-container .card-1{
+    margin-top: -40px;
+ }
+ .offer-container .offer-text{
+    text-align: center;
+    margin-bottom: 30px;
+ }
+ .card:hover , .card-1:hover{
+    transform: skewX(-4deg);
+ }
+ .offer-text{
+    font-size: 20px;
+    margin-bottom: 8px;
+ }
+ .card-1-detail{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    gap: 10px;
+    margin-bottom: 15px;
+ }
+ .card-1-detail span{
+    color: red;
+    font-size: 20px;
+ }
+ .card-1-detail del{
+    color: red;
+
+ }
+ #cart{
+   background-color: rgba(175, 155, 131, 0.553);
+ }
+ #cart #go{
+   font-size: 20px;
+   font-weight: 600;
+   display: inline-block;
+   margin-top: 8px;
+   text-decoration: none;
+ }
+.add-to-cart{
+font-size: 17px;
+    padding: 10px;
+  width: 200px;
+  border-radius: 8px;
+}
+#man h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+}
+.man-container{
+    background-color: rgba(16, 51, 105, 0.844);
+    gap: 40px;
+    
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+}
+.man-parent{
+   display: flex;
+   flex-direction: column;
+   justify-content: space-between;
+    height: auto;
+   overflow: hidden;
+   border: 2px solid black;
+}
+
+.man-img img{
+   display: block;
+ height: 500px;
+   margin-bottom: 20px;
+   object-fit: cover;
+   width: 100%;
+   
+}
+.man-parent .man-text{
+   text-align: center;
+}
+.add-to-cart{
+display: flex;
+justify-content:center ;
+align-items: center;
+   text-align: center;
+   margin: auto;
+
+}
+
+#Women h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+}
+.women-container{
+    background-color: rgba(179, 139, 179, 0.686);
+    gap: 40px;
+    
+    padding: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    
+}
+.women-parent{
+   
+    height: auto;
+   overflow: hidden;
+   border: 2px solid black;
+}
+
+.women-img img{
+   display: block;
+ height: 30%;
+   margin-bottom: 20px;
+   object-fit: cover;
+   width: 100%;
+   
+}
+.women-parent .women-text{
+   text-align: center;
+}
+.add-to-cart{
+display: flex;
+justify-content:center ;
+align-items: center;
+   text-align: center;
+   margin: auto;
+
+}
+
+#cart-icon{
+   
+   margin-top: 10px;
+
+}
+#cart{display: none;
+border: 2px solid black;
+padding: 3px;
+}
+#cart-link{
+   position: relative;
+   color: white;
+   text-decoration: none;
+}
+#count{
+   position: absolute;
+   color: beige;
+   background-color: red;
+   border-radius: 50%;
+   padding: 2px;
+}
+#products-iogo{
+   text-align: center;
+   margin: auto;
+}
+.products-logo{
+   display: flex;
+   align-items: center;
+   gap: 20px;
+}
+
+.products-logo .back{
+   text-decoration: none;
+   color: black;
+   font-size: 20px;
+
+}
+#exl h2{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 70px;
+    margin-bottom: 15px;
+}
+.ex-container{
+background-color: bisque;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: space-around;
+   gap: 10px;
+}
+#exl .ex-parent{
+   margin-top: 20px;
+   position: relative;
+   width: 250px;
+   height: 220px;
+   transform-style: preserve-3d;
+
+}
+#exl .ex-front ,
+#exl .ex-back {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   backface-visibility: hidden;
+   transition: 0.5s;
+}
+#exl .ex-back{
+padding: 25px 16px;
+text-align: center;
+box-sizing: border-box;
+   transform: rotateY(180deg);
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 8px;
+}
+#exl .ex-parent:hover .ex-front{
+   transform: rotateY(-180deg);
+}
+#exl .ex-parent:hover .ex-back{
+   transform: rotateY(0);
+}
+
+#exl .ex-women .ex-back{
+   background-color: pink;
+   color: white;
+}
+#exl .ex-man .ex-back{
+   background-color: rgb(5, 5, 65);
+   color: white;
+}
+#exl .ex-couple .ex-back{
+   background-color: rgb(193, 192, 255);
+   color: white;
+}
+#all-products{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+   padding: 15px 20px;
+}
+#all-products>div{
+   width: 100%;
+   border: 2px solid black;
+   padding: 12px;
+   text-align: center;
+   box-sizing: border-box;
+   background-color: beige;
+   border-radius: 10px;
+}
+#all-product img{
+   width: 80%;
+   height: 170px;
+   object-fit: contain;
+   display: block;
+}
+#all-product button{
+   padding: 5px 10px;
+   border: 1px solid black;
+
+}
+
+.end-fot{
+   background-color: black;
+   margin-top: 40px;
+   padding: 20px;
+   text-align: center;
+   color: white;
+}
+.con-fot h3{
+   margin-bottom: 8px;
+   color: white;
+}
+.con-fot p{color: white;
+   margin-top: 8px;
+}
+.bot-fot{color: white;
+   margin: 20px;
+   padding: 10px;
+}
+
+
+
+
+
+
+
+
+@media(max-width:600px){
+   .man-container,
+   .women-container,
+   .offer-container,
+   .ex-container{
+      grid-template-columns: 1fr ;
+      gap: 15px;
+      padding: 10px;
+   }
+   .man-img img ,
+   .women-img img ,
+   .card img ,
+   .card-1 img,
+   .ex-img img{
+      height: 200px;
+      object-fit: contain;
+   }
+   #man h2 ,
+   #women h2 ,
+   #offers h2 ,
+   #exl h2 {
+      font-size: 24px;
+      margin-top: 30px;
+   }
+   header nav , #top {
+flex-wrap: wrap;
+justify-content: center;
+      gap: 10px;
+      padding: 8px;
+   }
+   nav .logo img{
+      max-width: 140px;
+      height: auto;
+   }
+   #links-1 a ,
+   #links-2 a {
+      font-size: 13px;
+      padding: 8px;
+   }
+   #cart-icon{
+      font-size: 15px;
+   }
+   }

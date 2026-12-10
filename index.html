@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div id="top">
+                <!-- <div class="logo">
+    <img src="images/9f60eae7-e67f-4b10-aaba-5aacc2a55a10_250x100 (1).png" alt="">
+</div> -->
+                <div id="links-1">
+                    <a href="login.html" id="log-in"> Log in
+                        <i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="signup.html" id="sign-up"> Sign up
+                        <i class="fa-solid fa-user-plus"></i></a>
+                </div>
+                <div id="links-2" style="display: none;">
+                    <h2 style="display: inline;">Hi!</h2>
+                    <a href="#logout" id="log-out"> Log out</a>
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                </div>
+
+                <div class="logo">
+                    <img src="images/9f60eae7-e67f-4b10-aaba-5aacc2a55a10_250x100 (2).png" alt="">
+                </div>
+
+
+                <div id="cart-icon">
+                    <a href="#cart" id="cart-link">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span id="count">0</span>
+                    </a>
+
+                    <div id="cart">
+                        <h3>cart</h3>
+                        <div id="cart-items"></div>
+                        <a href="products.html" id="go">products</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <nav class="nav-2">
+            <ul class="catogry-list">
+                <li>
+                    <a href="#all" class="cat-link">Home</a>
+                </li>
+                <li>
+                    <a href="#offers" class="cat-link">OFFERS</a>
+                </li>
+                <li>
+                    <a href="#man" class="cat-link">MAN</a>
+                </li>
+                <li>
+                    <a href="#women" class="cat-link">WOMEN</a>
+                </li>
+
+                <li>
+                    <a href="#exl" class="cat-link">EXCLUSIVE COLLECTION</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="he-ro">
+            <div class="hero-container">
+                <div class="hero-par-wide">
+                    <img src="images/ddc119ecbe5b0c302909091e8cdc4c8c.jpg" alt="">
+
+                </div>
+
+                <div class="hero-par">
+                    <img src="images/OIP.webp" alt="">
+
+                </div>
+                <div class="hero-text">
+                    <h2>The Best Option</h2>
+                </div>
+                <div class="hero-par">
+                    <img src="images/OIP (2).webp" alt="">
+
+                </div>
+
+                <div class="hero-par-wide">
+                    <img src="images/OIP (3).webp" alt="">
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <section id="offers">
+        <h2>Special Offers</h2>
+        <div class="offer-container">
+            <div class="card-1">
+                <div class="card-img">
+                    <img src="images/download (mms1).webp" alt="">
+                </div>
+                <div class="offer-text">
+                    <h3>Dior Sauvage</h3>
+                    <div class="card-1-detail">
+                        <span>25% off</span>
+                        <p><del>160$</del></p>
+                        <p>120$</p>
+                    </div>
+                    <button class="add-to-cart" data-id="20" data-name="mmm" data-price="120"
+                        data-img="download (mms1).webp">Add to cart</button>
+                </div>
+
+
+
+            </div>
+
+
+
+            <div class="card">
+                <div class="card-img">
+                    <img src="images/OIP (wws1).webp" alt="">
+                </div>
+                <div class="offer-text">
+                    <h3>Jean Miss</h3>
+                    <div class="card-1-detail">
+                        <span>30% off</span>
+                        <p><del>200$</del></p>
+                        <p>140$</p>
+                    </div>
+                    <button class="add-to-cart" data-id="30" data-name="mmm" data-price="140"
+                        data-img="OIP (wws1).webp"> Add to cart</button>
+                </div>
+            </div>
+    </section>
+
+
+    <section id="man">
+        <h2>Man Section</h2>
+        <div class="man-container">
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/mmmmm.webp" alt="" width="250px" height="200px">
+                </div>
+                <div class="man-text">
+                    <h3>Dior Homme</h3>
+                    <p>90$</p>
+                </div>
+                <button class="add-to-cart" data-img="oip 15.webp" data-id="305" data-name="Dior Homme"
+                    data-price="90">Add to cart</button>
+            </div>
+
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/OIP 2.webp" alt="" width="285px">
+                </div>
+                <div class="man-text">
+                    <h3>Parfums de Marly Layton</h3>
+                    <p>59$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP 2.webp" data-id="304" data-name="Parfums de Marly Layton"
+                    data-price="59">Add to cart</button>
+            </div>
+
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/OIP 13.webp" alt="" width="288px">
+                </div>
+                <div class="man-text">
+                    <h3>Dior Sauvage</h3>
+                    <p>80$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP 13.webp" data-id="303" data-name="Dior Sauvage"
+                    data-price="80">Add to cart</button>
+            </div>
+
+
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/oip 6.jpg" alt="" width="288px">
+                </div>
+                <div class="man-text">
+                    <h3>Pheromone Cologne</h3>
+                    <p>22$</p>
+                </div>
+                <button class="add-to-cart" data-img="oip 6.jpg" data-id="302" data-name="Pheromone Cologne"
+                    data-price="22">Add to cart</button>
+            </div>
+
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/OIP 7.webp" alt="" width="288px">
+                </div>
+                <div class="man-text">
+                    <h3>Louis Vuitton Ombre</h3>
+                    <p>50$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP 7.webp" data-id="301" data-name="Louis Vuitton Ombre"
+                    data-price="50">Add to cart</button>
+            </div>
+            <div class="man-parent">
+                <div class="man-img">
+                    <img src="images/OIP 8.webp" alt="" width="288px">
+                </div>
+                <div class="man-text">
+                    <h3>Paco Rabanne</h3>
+                    <p>1000$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP 8.webp" data-id="300" data-name="Paco Rabanne"
+                    data-price="1000">Add to cart</button>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+
+    <section id="women">
+        <h2>Women Section</h2>
+        <div class="women-container">
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w10.webp" alt="" width="250px" height="200px">
+                </div>
+                <div class="women-text">
+                    <h3>Shiseido zen</h3>
+                    <p>70$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w10.webp" data-id="207" data-name="Shiseido zen"
+                    data-price="70">Add to cart</button>
+            </div>
+
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w17.webp" alt="" width="285px">
+                </div>
+                <div class="women-text">
+                    <h3>Coco Chanel</h3>
+                    <p>50$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w17.webp" data-id="205" data-name="Coco Chanel"
+                    data-price="50">Add to cart</button>
+            </div>
+
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w12.webp" alt="" width="288px">
+                </div>
+                <div class="women-text">
+                    <h3>Kristal Eau de Parfum</h3>
+                    <p>900$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w12.webp" data-id="204" data-name="Kristal Eau de Parfum"
+                    data-price="900">Add to cart</button>
+            </div>
+
+
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w13.webp" alt="" width="288px">
+                </div>
+                <div class="women-text">
+                    <h3>Fragrance World Rose</h3>
+                    <p>600$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w13.webp" data-id="203" data-name="Fragrance World Rose"
+                    data-price="600">Add to cart</button>
+            </div>
+
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w14.webp" alt="" width="288px">
+                </div>
+                <div class="women-text">
+                    <h3>Burberry London </h3>
+                    <p>500$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w14.webp" data-id="202" data-name="Burberry London"
+                    data-price="500">Add to cart</button>
+            </div>
+            <div class="women-parent">
+                <div class="women-img">
+                    <img src="images/OIP w15.webp" alt="" width="288px">
+                </div>
+                <div class="women-text">
+                    <h3>Clinique Happy</h3>
+                    <p>730$</p>
+                </div>
+                <button class="add-to-cart" data-img="OIP w15.webp" data-id="201" data-name="Clinique Happy"
+                    data-price="730">Add to cart</button>
+            </div>
+
+        </div>
+
+
+
+    </section>
+
+    <section id="exl">
+
+
+        <h2>Exclusively</h2>
+        <div class="ex-container">
+            <div class="ex-parent ex-women">
+                <div class="ex-front">
+                    <img src="images/women.jpg" alt="" width="250px" height="200px">
+                </div>
+                <div class="ex-back">
+                    <h3>Bellavita Luxury Set</h3>
+                    <span class="des">Floral & Sweet</span>
+                    <p class="price">400$</p>
+
+                    <button class="add-to-cart" data-img="women.jpg" data-id="102" data-name="Bellavita Luxury Set"
+                        data-price="400">Add to cart</button>
+                </div>
+            </div>
+
+            <div class="ex-parent ex-couple">
+                <div class="ex-front">
+                    <img src="images/couple.jpg" alt="" width="250px" height="200px">
+                </div>
+                <div class="ex-back">
+                    <h3>Evorah Couple Duo</h3>
+                    <span class="des">His & Hers</span>
+                    <p class="price">500$</p>
+
+                    <button class="add-to-cart" data-img="couple.jpg" data-id="101" data-name="Evorah Couple Duo"
+                        data-price="500">Add to cart</button>
+                </div>
+            </div>
+
+
+            <div class="ex-parent ex-man">
+                <div class="ex-front">
+                    <img src="images/man.jpg" alt="" width="250px" height="200px">
+                </div>
+                <div class="ex-back">
+                    <h3>Gentleman Collection</h3>
+                    <span class="des">Bold & Woody</span>
+                    <p class="price">300$</p>
+
+                    <button class="add-to-cart" data-img="man.jpg" data-id="100" data-name="Gentleman Collection"
+                        data-price="300">Add to cart</button>
+                </div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+    </section>
+<footer class="end-fot">
+<div class="con-fot">
+<h3>NOUVONA</h3>
+<p>Luxury Fragrances Crafted to Leave a Lasting 
+    Impression
+</p>
+<p class="con-fot">Support@no.com</p>
+</div>
+<div class="bot-fot">
+<p>&copy; 2026 . All rights reserved</p>
+</div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
